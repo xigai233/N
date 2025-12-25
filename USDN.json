@@ -1,0 +1,17 @@
+{
+  "name": "USDN",
+  "symbol": "USDN",
+  "description": "A cryptocurrency pegged to the US dollar",
+  "image": "https://freeimage.host/i/fMlaKI1",
+  "external_url": "",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://freeimage.host/i/fMlaKI1",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
