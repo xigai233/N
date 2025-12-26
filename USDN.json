@@ -1,14 +1,14 @@
 {
   "name": "USDN",
   "symbol": "USDN",
-  "description": "A cryptocurrency pegged to the US dollar",
-  "image": "https://freeimage.host/i/fMlaKI1",
+  "description": "The new Stable Dollar that anchored at a one-to-one rate with the US dollar",
+  "image": "https://i.imgur.com/JiKTDwi.png",
   "external_url": "",
   "attributes": [],
   "properties": {
     "files": [
       {
-        "uri": "https://freeimage.host/i/fMlaKI1",
+        "uri": "https://i.imgur.com/JiKTDwi.png",
         "type": "image/png"
       }
     ],
